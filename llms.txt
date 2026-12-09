@@ -1,0 +1,23 @@
+# SharkieMaker
+
+> Free, zero-dependency browser CAD STEP generator built by ElectroSharks (FTC Team #21544, Venezuela) for FTC, FRC, and robotics teams.
+> Live app: https://sharkiemaker.github.io/
+> Source repository: https://github.com/sharkiemaker/sharkiemaker.github.io
+
+## What SharkieMaker Does
+SharkieMaker is a client-side parametric mechanical CAD web application that designs custom robotics transmission parts in real-time 3D (WebGL) and exports exact B-rep solid `.step` (ISO 10303-21 AP214) files directly in the browser without login or server processing.
+
+### Supported Mechanical Parts
+- **Involute Gears:** external spur, external helical, herringbone (double helix), internal ring (spur and helical), and linear racks. Presets include MOD 0.8 (goBILDA, REV metal), MOD 0.75 (REV plastic), MOD 1.0 (Studica/ISO), 32 DP (AndyMark, TETRIX), 24 DP (VEX V5), 20 DP (AndyMark, REV ION, WCP), 16 DP, 12 DP, 48 DP (Actobotics), ISO 54 metric modules (0.3–6.0), and industrial DP.
+- **Synchronous Belt Pulleys:** GT2 (2 mm, 3 mm, 5 mm), HTD (3 mm, 5 mm, 8 mm), MXL, XL, L, T2.5, T5, and AT5 with optional flanges and 3D-print groove clearance.
+- **Chain Sprockets:** ANSI B29.1 / ISO 606 profiles for #25, 8 mm (05B), #35, #40, #41, #50, #60, 06B, 08B, and #081.
+- **Shafts & Mounting Patterns:** round, hex, 8 mm & 12 mm REX, D-shaft, Double-D, square (VEX 1/8 in & 1/4 in), keyed, and spline (REV MAXSpline 1/2 in, 24T/25T servo splines), standard bearings, and bolt circles for goBILDA, REV, AndyMark, Studica, TETRIX, Actobotics, VEX V5, and WCP.
+- **Center-to-Center Calculator & Error Diagrams:** calculates pitch diameters, ratios, center distance (external/internal gears, rack pinion height, belt teeth, chain links) with visual CAD schematics.
+
+## CAD Compatibility
+Exported `.step` solids open in FreeCAD, Autodesk Fusion, SolidWorks, Onshape, and major CAD suites.
+
+## Creators
+Built by **ElectroSharks — FTC Team #21544** (Venezuela).
+- Instagram: https://www.instagram.com/electrosharks_ftc/
+- Email: electrosharksvzla@gmail.com
